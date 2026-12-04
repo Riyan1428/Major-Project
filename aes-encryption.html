@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AES-256 Encryption - ExamSecure</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">🛡️</div>
+
+            <div>
+                <h2>ExamSecure</h2>
+                <span>Blockchain Security</span>
+            </div>
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item">
+                <span>📊</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="upload.html" class="nav-item">
+                <span>📤</span>
+                <span>Upload Exam Paper</span>
+            </a>
+
+            <a href="aes-encryption.html" class="nav-item active">
+                <span>🔐</span>
+                <span>AES Encryption</span>
+            </a>
+
+            <a href="./blockchain.html" class="nav-item">
+                <span>⛓️</span>
+                <span>Blockchain Records</span>
+            </a>
+
+            <a href="./verify.html" class="nav-item">
+                <span>🔎</span>
+                <span>Verify Paper</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>🏫</span>
+                <span>Authorized Centers</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>📋</span>
+                <span>Audit History</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>⚙️</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SYSTEM STATUS -->
+        <div class="sidebar-status">
+
+            <div class="status-title">
+                <span class="status-dot"></span>
+                System Secure
+            </div>
+
+            <p>AES Encryption Active</p>
+            <p>Blockchain Connected</p>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+            🔗 Blockchain Protected
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <h1>AES-256 Encryption</h1>
+
+                <p>
+                    Encrypt examination papers before blockchain protection
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button class="notification-button">
+                    🔔
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        👨‍💼
+                    </div>
+
+                     <div class="profile-info">
+                            <strong id="dashboardUserName">
+                                Administrator
+                            </strong>
+
+                            <span>Administrator</span>
+                        </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- SECURITY BANNER -->
+        <section class="security-banner">
+
+            <div class="security-banner-icon">
+                🔐
+            </div>
+
+            <div>
+
+                <h3>AES-256 Secure Encryption</h3>
+
+                <p>
+                    Your examination paper is protected using
+                    AES-256 encryption before secure storage.
+                </p>
+
+            </div>
+
+            <span class="secure-label" style="color: green;">
+                ● AES-256 ACTIVE
+            </span>
+
+        </section>
+
+
+        <!-- ENCRYPTION CONTENT -->
+        <section class="encryption-section">
+
+
+            <!-- SELECT PAPER -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Select Exam Paper</h2>
+
+                        <p>
+                            Select the PDF paper that you want to encrypt.
+                        </p>
+
+                    </div>
+
+                    <span class="required-badge">
+                        PDF
+                    </span>
+
+                </div>
+
+
+                <div class="encryption-file-area">
+
+                    <div class="encryption-file-icon">
+                        📄
+                    </div>
+
+                    <div class="encryption-file-info">
+
+                        <h3 id="encryptionFileName">
+                            No paper selected
+                        </h3>
+
+                        <p id="encryptionFileSize">
+                            Select a PDF file to continue
+                        </p>
+
+                    </div>
+
+                    <label
+                        for="encryptionFile"
+                        class="choose-file-button"
+                    >
+                        Select Paper
+                    </label>
+
+                    <input
+                        type="file"
+                        id="encryptionFile"
+                        accept=".pdf,application/pdf"
+                        hidden
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- ENCRYPTION KEY -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Encryption Key</h2>
+
+                        <p>
+                            Enter a secure key for AES-256 encryption.
+                        </p>
+
+                    </div>
+
+                    <span class="required-badge">
+                        AES-256
+                    </span>
+
+                </div>
+
+
+                <div class="encryption-key-box">
+
+                    <div class="form-group">
+
+                        <label for="encryptionKey">
+                            Encryption Key
+                        </label>
+
+                        <div class="key-input-wrapper">
+
+                            <input
+                                type="password"
+                                id="encryptionKey"
+                                placeholder="Enter encryption key"
+                            >
+
+                            <button
+                                type="button"
+                                id="toggleEncryptionKey"
+                                class="key-toggle"
+                            >
+                                👁
+                            </button>
+
+                        </div>
+
+                        <small>
+                            Use a strong key for better security.
+                        </small>
+
+                    </div>
+
+
+                    <div class="key-strength">
+
+                        <span>Key Strength</span>
+
+                        <div class="strength-bar">
+
+                            <div
+                                id="keyStrengthBar"
+                                class="strength-progress"
+                            ></div>
+
+                        </div>
+
+                        <strong id="keyStrengthText">
+                            Not entered
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ENCRYPTION PROCESS -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Encryption Process</h2>
+
+                        <p>
+                            Your paper will pass through the AES-256
+                            encryption process.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="encryption-process">
+
+
+                    <div
+                        class="encryption-process-step"
+                        id="encryptionStep1"
+                    >
+
+                        <div class="process-icon">
+                            📄
+                        </div>
+
+                        <div>
+                            <h3>Original Paper</h3>
+                            <p>Plain PDF document</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="process-arrow">
+                        →
+                    </div>
+
+
+                    <div
+                        class="encryption-process-step"
+                        id="encryptionStep2"
+                    >
+
+                        <div class="process-icon">
+                            🔑
+                        </div>
+
+                        <div>
+                            <h3>Encryption Key</h3>
+                            <p>AES-256 security key</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="process-arrow">
+                        →
+                    </div>
+
+
+                    <div
+                        class="encryption-process-step"
+                        id="encryptionStep3"
+                    >
+
+                        <div class="process-icon">
+                            🔐
+                        </div>
+
+                        <div>
+                            <h3>AES-256</h3>
+                            <p>Encrypted document</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="process-arrow">
+                        →
+                    </div>
+
+
+                    <div
+                        class="encryption-process-step"
+                        id="encryptionStep4"
+                    >
+
+                        <div class="process-icon">
+                            🛡️
+                        </div>
+
+                        <div>
+                            <h3>Protected</h3>
+                            <p>Ready for next security layer</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+            <div class="upload-actions">
+
+                <button
+                    type="button"
+                    class="cancel-button"
+                    onclick="window.location.href='dashboard.html'"
+                >
+                    Cancel
+                </button>
+
+
+                <button
+                    type="button"
+                    id="encryptButton"
+                    class="secure-upload-button"
+                >
+                    🔐 Encrypt Paper
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ExamSecure
+            </span>
+
+            <span>
+                🔒 AES-256 Protected Environment
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

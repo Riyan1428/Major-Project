@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Blockchain Security | Exam Security</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="dashboard-container">
+
+
+    <!-- ==========================================
+         SIDEBAR
+         ========================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- SIDEBAR LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="sidebar-logo-icon">
+                🛡️
+            </div>
+
+            <div>
+
+                <h2>
+                    ExamSecure
+                </h2>
+
+                <span>
+                    Security System
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==========================================
+             NAVIGATION
+             ========================================== -->
+
+        <nav class="sidebar-nav">
+
+
+            <!-- DASHBOARD -->
+
+            <a
+                href="dashboard.html"
+                class="nav-item"
+            >
+
+                <span>📊</span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <!-- UPLOAD -->
+
+            <a
+                href="upload.html"
+                class="nav-item"
+            >
+
+                <span>📤</span>
+
+                <span>
+                    Upload Exam Paper
+                </span>
+
+            </a>
+
+
+            <!-- AES -->
+
+            <a
+                href="aes-encryption.html"
+                class="nav-item"
+            >
+
+                <span>🔐</span>
+
+                <span>
+                    AES Encryption
+                </span>
+
+            </a>
+
+
+            <!-- BLOCKCHAIN -->
+
+            <a
+                href="blockchain.html"
+                class="nav-item active"
+            >
+
+                <span>⛓️</span>
+
+                <span>
+                    Blockchain Records
+                </span>
+
+            </a>
+
+
+            <!-- VERIFY -->
+
+            <a
+                href="verify.html"
+                class="nav-item"
+            >
+
+                <span>🔎</span>
+
+                <span>
+                    Verify Paper
+                </span>
+
+            </a>
+
+
+            <!-- AUTHORIZED CENTERS -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <span>🏫</span>
+
+                <span>
+                    Authorized Centers
+                </span>
+
+            </a>
+
+
+            <!-- AUDIT HISTORY -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <span>📋</span>
+
+                <span>
+                    Audit History
+                </span>
+
+            </a>
+
+
+            <!-- SETTINGS -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <span>⚙️</span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- ==========================================
+             SIDEBAR BOTTOM
+             ========================================== -->
+
+        <div class="sidebar-bottom">
+
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                <div>
+
+                    <strong>
+                        System Secure
+                    </strong>
+
+                    <small>
+                        All systems operational
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="sidebar-brand">
+
+                🔒 Blockchain Protected
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- ==========================================
+         BLOCKCHAIN PAGE
+         ========================================== -->
+
+    <div class="blockchain-page">
+
+
+        <!-- ==========================================
+             HEADER
+             ========================================== -->
+
+        <header class="blockchain-header">
+
+
+            <div class="header-left">
+
+
+                <div class="blockchain-logo">
+                    ⛓️
+                </div>
+
+
+                <div>
+
+                    <h1>
+                        Blockchain Security
+                    </h1>
+
+                    <p>
+                        Secure Exam Paper Verification
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <a
+                href="dashboard.html"
+                class="back-button"
+            >
+
+                ← Back to Dashboard
+
+            </a>
+
+
+        </header>
+
+
+
+        <!-- ==========================================
+             MAIN CONTENT
+             ========================================== -->
+
+        <main class="blockchain-container">
+
+
+            <!-- ==========================================
+                 INTRO CARD
+                 ========================================== -->
+
+            <section class="blockchain-intro">
+
+
+                <div class="intro-icon">
+                    🔐
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Blockchain-Based Exam Security
+                    </h2>
+
+
+                    <p>
+
+                        Store and verify exam paper records
+                        using blockchain technology. Each record
+                        is linked securely with the previous block.
+
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ==========================================
+                 BLOCKCHAIN STATUS
+                 ========================================== -->
+
+            <section class="blockchain-status">
+
+
+                <!-- STATUS -->
+
+                <div class="status-card">
+
+
+                    <span class="status-icon">
+                        🟢
+                    </span>
+
+
+                    <div>
+
+                        <span class="status-label">
+                            Blockchain Status
+                        </span>
+
+
+                        <strong>
+                            Active
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- TOTAL BLOCKS -->
+
+                <div class="status-card">
+
+
+                    <span class="status-icon">
+                        📦
+                    </span>
+
+
+                    <div>
+
+                        <span class="status-label">
+                            Total Blocks
+                        </span>
+
+
+                        <strong id="totalBlocks">
+                            0
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- SECURITY -->
+
+                <div class="status-card">
+
+
+                    <span class="status-icon">
+                        🛡️
+                    </span>
+
+
+                    <div>
+
+                        <span class="status-label">
+                            Security
+                        </span>
+
+
+                        <strong>
+                            Protected
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ==========================================
+                 CREATE BLOCK CARD
+                 ========================================== -->
+
+            <section class="blockchain-card">
+
+
+                <div class="card-header">
+
+
+                    <div>
+
+                        <h2>
+                            📄 Add Exam Paper Record
+                        </h2>
+
+
+                        <p>
+                            Create a blockchain record for
+                            an exam paper.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- EXAMINATION NAME -->
+
+                <div class="form-group">
+
+
+                    <label for="blockExamName">
+                        Examination Name
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="blockExamName"
+                        placeholder="Enter examination name"
+                    >
+
+
+                </div>
+
+
+
+                <!-- SUBJECT -->
+
+                <div class="form-group">
+
+
+                    <label for="blockSubject">
+                        Subject
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="blockSubject"
+                        placeholder="Enter subject"
+                    >
+
+
+                </div>
+
+
+
+                <!-- EXAM CODE -->
+
+                <div class="form-group">
+
+
+                    <label for="blockExamCode">
+                        Exam Code
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="blockExamCode"
+                        placeholder="Enter exam code"
+                    >
+
+
+                </div>
+
+
+
+                <!-- CREATE BLOCK BUTTON -->
+
+                <button
+                    type="button"
+                    id="createBlockButton"
+                    class="blockchain-button"
+                >
+
+                    ⛓️ Create Blockchain Block
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- ==========================================
+                 BLOCKCHAIN LEDGER
+                 ========================================== -->
+
+            <section class="blockchain-card">
+
+
+                <div class="card-header">
+
+
+                    <div>
+
+                        <h2>
+                            ⛓️ Blockchain Ledger
+                        </h2>
+
+
+                        <p>
+                            Exam paper records stored in
+                            the blockchain.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- BLOCKCHAIN LIST -->
+
+                <div
+                    id="blockchainContainer"
+                    class="blockchain-container-list"
+                >
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div
+                        id="emptyBlockchain"
+                        class="empty-blockchain"
+                    >
+
+
+                        <div class="empty-icon">
+                            📦
+                        </div>
+
+
+                        <h3>
+                            No Blocks Created
+                        </h3>
+
+
+                        <p>
+
+                            Create an exam paper record to
+                            generate your first blockchain block.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT
+     ========================================== -->
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

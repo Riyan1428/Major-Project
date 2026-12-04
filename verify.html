@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify Exam Paper - ExamSecure</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">🛡️</div>
+
+            <div>
+                <h2>ExamSecure</h2>
+                <span>Blockchain Security</span>
+            </div>
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item">
+                <span>📊</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="upload.html" class="nav-item">
+                <span>📤</span>
+                <span>Upload Exam Paper</span>
+            </a>
+
+            <a href="aes-encryption.html" class="nav-item">
+                <span>🔐</span>
+                <span>AES Encryption</span>
+            </a>
+
+            <a href="blockchain.html" class="nav-item">
+                <span>⛓️</span>
+                <span>Blockchain Records</span>
+            </a>
+
+            <a href="verify.html" class="nav-item active">
+                <span>🔎</span>
+                <span>Verify Paper</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>🏫</span>
+                <span>Authorized Centers</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>📋</span>
+                <span>Audit History</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>⚙️</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-status">
+
+            <div class="status-title">
+                <span class="status-dot"></span>
+                System Secure
+            </div>
+
+            <p>AES Encryption Active</p>
+            <p>Blockchain Connected</p>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+            🔗 Blockchain Protected
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="dashboard-main">
+
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <h1>Verify Exam Paper</h1>
+
+                <p>
+                    Verify the authenticity and integrity of an examination paper
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button class="notification-button">
+                    🔔
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        👨‍💼
+                    </div>
+
+                    <div>
+
+                        <strong id="verifyUserName">
+                            Administrator
+                        </strong>
+
+                        <span id="verifyUserRole">
+                            Administrator
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- SECURITY BANNER -->
+        <section class="security-banner">
+
+            <div class="security-banner-icon">
+                🔎
+            </div>
+
+            <div>
+
+                <h3>Paper Verification</h3>
+
+                <p>
+                    Upload a paper or enter its verification details
+                    to check authenticity and integrity.
+                </p>
+
+            </div>
+
+            <span class="secure-label">
+                ● SECURE
+            </span>
+
+        </section>
+
+
+        <!-- VERIFY CONTENT -->
+        <section class="upload-section">
+
+
+            <!-- FILE VERIFICATION -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Verify Examination Paper</h2>
+
+                        <p>
+                            Select the PDF examination paper you want to verify.
+                        </p>
+
+                    </div>
+
+                    <span class="required-badge">
+                        PDF ONLY
+                    </span>
+
+                </div>
+
+
+                <div class="upload-area" id="verifyUploadArea">
+
+                    <div class="upload-icon">
+                        🔎
+                    </div>
+
+                    <h3>Select Exam Paper</h3>
+
+                    <p>
+                        Drag & drop your PDF here or choose a file
+                    </p>
+
+                    <label
+                        for="verifyPaper"
+                        class="choose-file-button"
+                    >
+                        Choose PDF File
+                    </label>
+
+                    <input
+                        type="file"
+                        id="verifyPaper"
+                        accept=".pdf,application/pdf"
+                        hidden
+                    >
+
+                    <small>
+                        Maximum file size: 10 MB
+                    </small>
+
+                </div>
+
+
+                <!-- SELECTED FILE -->
+                <div
+                    class="selected-file"
+                    id="verifySelectedFile"
+                    style="display: none;"
+                >
+
+                    <div class="file-icon">
+                        📕
+                    </div>
+
+                    <div class="file-details">
+
+                        <strong id="verifyFileName">
+                            exam-paper.pdf
+                        </strong>
+
+                        <span id="verifyFileSize">
+                            0 KB
+                        </span>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="removeVerifyFile"
+                        class="remove-file"
+                    >
+                        ✕
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- VERIFICATION DETAILS -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Verification Details</h2>
+
+                        <p>
+                            Enter the information associated with the paper.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="verifyExamCode">
+                            Exam Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="verifyExamCode"
+                            placeholder="e.g. CS-501"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="verifyHash">
+                            Paper Hash
+                        </label>
+
+                        <input
+                            type="text"
+                            id="verifyHash"
+                            placeholder="Enter SHA-256 hash"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VERIFICATION CHECKS -->
+            <div class="upload-card">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>Verification Checks</h2>
+
+                        <p>
+                            The system will perform the following checks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="security-workflow">
+
+                    <div class="workflow-step" id="verifyStepFile">
+
+                        <div class="workflow-number">
+                            01
+                        </div>
+
+                        <div class="workflow-icon">
+                            📄
+                        </div>
+
+                        <div>
+                            <h3>Paper</h3>
+                            <p>File selected</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="workflow-line"></div>
+
+
+                    <div class="workflow-step" id="verifyStepHash">
+
+                        <div class="workflow-number">
+                            02
+                        </div>
+
+                        <div class="workflow-icon">
+                            #️⃣
+                        </div>
+
+                        <div>
+                            <h3>SHA-256</h3>
+                            <p>Hash verification</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="workflow-line"></div>
+
+
+                    <div class="workflow-step" id="verifyStepBlockchain">
+
+                        <div class="workflow-number">
+                            03
+                        </div>
+
+                        <div class="workflow-icon">
+                            ⛓️
+                        </div>
+
+                        <div>
+                            <h3>Blockchain</h3>
+                            <p>Record verification</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="workflow-line"></div>
+
+
+                    <div class="workflow-step" id="verifyStepResult">
+
+                        <div class="workflow-number">
+                            04
+                        </div>
+
+                        <div class="workflow-icon">
+                            🛡️
+                        </div>
+
+                        <div>
+                            <h3>Result</h3>
+                            <p>Authenticity check</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTION -->
+            <div class="upload-actions">
+
+                <button
+                    type="button"
+                    class="cancel-button"
+                    onclick="window.location.href='dashboard.html'"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    id="verifyPaperButton"
+                    class="secure-upload-button"
+                >
+                    🔎 Verify Exam Paper
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ExamSecure
+            </span>
+
+            <span>
+                🔒 Secure Examination Infrastructure
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

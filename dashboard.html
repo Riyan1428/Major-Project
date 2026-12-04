@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - Exam Paper Security</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="sidebar-logo-icon">
+                🛡️
+            </div>
+
+            <div>
+                <h2>ExamSecure</h2>
+                <span>Security System</span>
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-nav">
+
+            <a href="#" class="nav-item active">
+                <span>📊</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="./upload.html" class="nav-item">
+                <span>📤</span>
+                <span>Upload Exam Paper</span>
+            </a>
+
+            <a href="./aes-encryption.html" class="nav-item">
+                <span>🔐</span>
+                <span>AES Encryption</span>
+            </a>
+
+            <!-- BLOCKCHAIN RECORDS -->
+            <a href="/blockchain.html" class="nav-item">
+    <span>⛓️</span>
+    <span>Blockchain Records</span>
+</a>
+            <a href="/verify.html" class="nav-item">
+    <span>🔎</span>
+    <span>Verify Paper</span>
+    </a>
+
+            <a href="#" class="nav-item">
+                <span>🏫</span>
+                <span>Authorized Centers</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>📋</span>
+                <span>Audit History</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>⚙️</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                <div>
+                    <strong>System Secure</strong>
+                    <small>All systems operational</small>
+                </div>
+
+            </div>
+
+            <div class="sidebar-brand">
+                🔒 Blockchain Protected
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="dashboard-main">
+
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p>
+                    Welcome back to your secure examination system.
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button class="notification-button">
+                    🔔
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        👨‍💼
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong id="dashboardUserName">
+                            Administrator
+                        </strong>
+
+                        <span>
+                            Administrator
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= SECURITY BANNER ================= -->
+        <section class="security-banner">
+
+            <div class="security-banner-icon">
+                🛡️
+            </div>
+
+            <div>
+
+                <h3>
+                    Security Status: Fully Protected
+                </h3>
+
+                <p>
+                    AES-256 encryption, SHA-256 hashing and
+                    blockchain verification are active.
+                </p>
+
+            </div>
+
+            <span class="secure-badge">
+                ● Secure
+            </span>
+
+        </section>
+
+
+        <!-- ================= STAT CARDS ================= -->
+        <section class="stats-grid">
+
+
+            <!-- TOTAL PAPERS -->
+            <div class="stat-card">
+
+                <div class="stat-icon blue">
+                    📄
+                </div>
+
+                <div>
+
+                    <span>Total Exam Papers</span>
+
+                    <h2>
+                        248
+                    </h2>
+
+                    <small>
+                        ↑ 12% this month
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- ENCRYPTED -->
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    🔐
+                </div>
+
+                <div>
+
+                    <span>Encrypted Papers</span>
+
+                    <h2>
+                        236
+                    </h2>
+
+                    <small>
+                        95.2% secured
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- BLOCKCHAIN -->
+            <div class="stat-card">
+
+                <div class="stat-icon purple">
+                    ⛓️
+                </div>
+
+                <div>
+
+                    <span>Blockchain Records</span>
+
+                    <h2>
+                        236
+                    </h2>
+
+                    <small>
+                        Verified on chain
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- VERIFIED -->
+            <div class="stat-card">
+
+                <div class="stat-icon orange">
+                    ✓
+                </div>
+
+                <div>
+
+                    <span>Verified Papers</span>
+
+                    <h2>
+                        221
+                    </h2>
+
+                    <small>
+                        98.4% authentic
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DASHBOARD GRID ================= -->
+        <section class="dashboard-grid">
+
+
+            <!-- ================= RECENT PAPERS ================= -->
+            <div class="dashboard-card recent-papers">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Recent Uploaded Papers
+                        </h3>
+
+                        <p>
+                            Latest examination papers added to the system.
+                        </p>
+
+                    </div>
+
+                    <button class="view-all">
+                        View All
+                    </button>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Paper ID</th>
+                                <th>Subject</th>
+                                <th>Exam</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>
+                                    #EP-0248
+                                </td>
+
+                                <td>
+                                    Computer Science
+                                </td>
+
+                                <td>
+                                    Final Exam
+                                </td>
+
+                                <td>
+                                    <span class="table-status secured">
+                                        Secured
+                                    </span>
+                                </td>
+
+                                <td>
+                                    12 Sep 2026
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    #EP-0247
+                                </td>
+
+                                <td>
+                                    Mathematics
+                                </td>
+
+                                <td>
+                                    Final Exam
+                                </td>
+
+                                <td>
+                                    <span class="table-status secured">
+                                        Secured
+                                    </span>
+                                </td>
+
+                                <td>
+                                    11 Sep 2026
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    #EP-0246
+                                </td>
+
+                                <td>
+                                    Physics
+                                </td>
+
+                                <td>
+                                    Mid Term
+                                </td>
+
+                                <td>
+                                    <span class="table-status pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td>
+                                    10 Sep 2026
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    #EP-0245
+                                </td>
+
+                                <td>
+                                    English
+                                </td>
+
+                                <td>
+                                    Final Exam
+                                </td>
+
+                                <td>
+                                    <span class="table-status secured">
+                                        Secured
+                                    </span>
+                                </td>
+
+                                <td>
+                                    09 Sep 2026
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= BLOCKCHAIN OVERVIEW ================= -->
+            <div class="dashboard-card blockchain-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Blockchain Overview
+                        </h3>
+
+                        <p>
+                            Latest blockchain activity.
+                        </p>
+
+                    </div>
+
+                    <span class="chain-status">
+                        ● Connected
+                    </span>
+
+                </div>
+
+
+                <div class="blockchain-info">
+
+
+                    <div class="chain-item">
+
+                        <span>
+                            Latest Block
+                        </span>
+
+                        <strong>
+                            #000248
+                        </strong>
+
+                    </div>
+
+
+                    <div class="chain-item">
+
+                        <span>
+                            Transactions
+                        </span>
+
+                        <strong>
+                            1,842
+                        </strong>
+
+                    </div>
+
+
+                    <div class="chain-item">
+
+                        <span>
+                            Network
+                        </span>
+
+                        <strong>
+                            Private
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hash-box">
+
+                    <span>
+                        Latest Block Hash
+                    </span>
+
+                    <code>
+                        7f83b1657ff1fc53b92dc18148a1d65d
+                    </code>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= HASH VERIFICATION ================= -->
+            <div class="dashboard-card verification-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            SHA-256 Hash Verification
+                        </h3>
+
+                        <p>
+                            Verify the authenticity of an exam paper.
+                        </p>
+
+                    </div>
+
+                    <span class="verification-icon">
+                        🔎
+                    </span>
+
+                </div>
+
+
+                <div class="verification-content">
+
+                    <div class="hash-input-wrapper">
+
+                        <input
+                            type="text"
+                            placeholder="Enter SHA-256 hash"
+                        >
+
+                        <button>
+                            Verify
+                        </button>
+
+                    </div>
+
+
+                    <div class="verification-result">
+                        ✓ Blockchain verification ready
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= AUTHORIZED CENTERS ================= -->
+            <div class="dashboard-card centers-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Authorized Exam Centers
+                        </h3>
+
+                        <p>
+                            Registered examination centers.
+                        </p>
+
+                    </div>
+
+                    <button class="view-all">
+                        Manage
+                    </button>
+
+                </div>
+
+
+                <div class="center-list">
+
+
+                    <div class="center-item">
+
+                        <div class="center-icon">
+                            🏫
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Central Examination Center
+                            </strong>
+
+                            <small>
+                                Nagpur
+                            </small>
+
+                        </div>
+
+                        <span class="center-active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="center-item">
+
+                        <div class="center-icon">
+                            🏫
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                City Examination Center
+                            </strong>
+
+                            <small>
+                                Pune
+                            </small>
+
+                        </div>
+
+                        <span class="center-active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="center-item">
+
+                        <div class="center-icon">
+                            🏫
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                University Examination Center
+                            </strong>
+
+                            <small>
+                                Mumbai
+                            </small>
+
+                        </div>
+
+                        <span class="center-active">
+                            Active
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= QUICK ACTIONS ================= -->
+        <section class="quick-actions">
+
+
+            <!-- UPLOAD -->
+            <a href="./upload.html" class="quick-action-card">
+
+                <span>
+                    📤
+                </span>
+
+                <div>
+
+                    <strong>
+                        Upload Paper
+                    </strong>
+
+                    <small>
+                        Secure a new exam paper
+                    </small>
+
+                </div>
+
+            </a>
+
+
+            <!-- AES -->
+            <a href="./aes-encryption.html" class="quick-action-card">
+
+                <span>
+                    🔐
+                </span>
+
+                <div>
+
+                    <strong>
+                        Encrypt Paper
+                    </strong>
+
+                    <small>
+                        Apply AES-256 encryption
+                    </small>
+
+                </div>
+
+            </a>
+
+
+            <!-- VERIFY -->
+            <div class="quick-action-card">
+
+                <span>
+                    🔎
+                </span>
+
+                <div>
+
+                    <strong>
+                        Verify Paper
+                    </strong>
+
+                    <small>
+                        Check SHA-256 hash
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- AUDIT -->
+            <div class="quick-action-card">
+
+                <span>
+                    📋
+                </span>
+
+                <div>
+
+                    <strong>
+                        Audit History
+                    </strong>
+
+                    <small>
+                        View system activity
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ExamSecure.
+                Blockchain-Based Exam Paper Security System.
+            </span>
+
+            <span>
+                AES-256 • SHA-256 • Blockchain
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
